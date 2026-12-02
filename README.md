@@ -1,3 +1,5 @@
+> **Fork note:** this fork applies PyAVD's design flow to the X1 SkyRacer flying car. See [`x1/`](x1/README.md) and the [results](x1/RESULTS.md). The original PyAVD code and README below are unchanged.
+
 # PyAVD - The *Cool* Plane Designer 
 
 ### AVD Group 11, Department of Aeronautics, Imperial College London
